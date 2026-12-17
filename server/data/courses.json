@@ -1,0 +1,10 @@
+[
+  {
+    "course_id": "01",
+    "course_name": "english",
+    "teacher": "liu",
+    "credit": 4,
+    "capacity": 5,
+    "status": "open"
+  }
+]
